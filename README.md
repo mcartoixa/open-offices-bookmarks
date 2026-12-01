@@ -1,6 +1,6 @@
 A manually curated list of studies and articles related to the advantages and drawbacks of open-plan offices.
 
-[![Dilbert](https://assets.amuniversal.com/97194cc0cbed0130f1a6001dd8b71c47)](https://dilbert.com/strip/2013-08-03)
+[![Dilbert](pix/dilbert-2013-08-03.gif)](https://web.archive.org/web/20230302140331/https://dilbert.com/strip/2013-08-03)
 
 ## Content
 * [Articles and opinions](#articles-and-opinions)
