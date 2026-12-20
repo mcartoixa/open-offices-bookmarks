@@ -11,6 +11,7 @@ A manually curated list of studies and articles related to the advantages and dr
 
 ## Articles and opinions
 ### Open-plan offices considered bad
+* 2026/11/20 [Why You Can't Focus in an Open Office](https://www.youtube.com/watch?v=HQPgvxNU94M) :tv::us: via [The Wall Street Journal](https://www.wsj.com/)
 * 2026/11/09 [Faut-il supprimer les open spaces ? Ces alternatives qui séduisent de plus en plus les entreprises](https://www.leparisien.fr/economie/entreprise/faut-il-supprimer-les-open-spaces-ces-alternatives-qui-seduisent-de-plus-en-plus-les-entreprises-09-11-2026-P5WMLC34MVCLVBMZZQRGCIESVE.php) :fr::lock: by [Emma Poesy](https://fr.linkedin.com/in/emma-poesy-0a5271196) via [Le Parisien](https://www.leparisien.fr)
 * 2026/08/18 [Faut-il abolir les open spaces ?](https://www.rts.ch/info/sante/2026/article/faut-il-abolir-les-open-spaces-les-explications-d-une-chercheuse-29325425.html) :fr: via [RTS](https://www.rts.ch/)
 * 2024/01/30 [There’s More Proof That Return to Office Is Pointless](https://gizmodo.com/more-proof-that-return-to-office-is-pointless-1851209231) :us: by [Maxwell Zeff](https://www.wired.com/author/maxwell-zeff/) via [gizmodo](https://gizmodo.com/)
@@ -30,6 +31,7 @@ A manually curated list of studies and articles related to the advantages and dr
 * 2018/07/16 [It's Official: Open-Plan Offices Are Now the Dumbest Management Fad of All Time](https://www.inc.com/geoffrey-james/its-official-open-plan-offices-are-now-dumbest-management-fad-of-all-time.html) :us: by [Geoffrey James](https://geoffreyjames.com/) via [Inc.](https://www.inc.com/)
 * 2018/07/04 [Open-Plan Offices Are Making Us Less Social](https://www.itprotoday.com/collaboration/open-plan-offices-are-making-us-less-social) :us: via [ITPro Today](https://www.itprotoday.com/)
 * 2017/10/04 [Open offices are overrated](https://www.youtube.com/watch?v=-p6WWRarjNs) :tv::us: via [Vox](https://www.youtube.com/channel/UCLXo7UDZvByw2ixzpQCufnA)
+* 2017/05/09 [Why You Can’t Concentrate at Work](https://www.wsj.com/articles/why-you-cant-concentrate-at-work-1494342840) :us::lock: by [Sue Shellenbarger](https://www.wsj.com/news/author/sue-shellenbarger) via [The Wall Street Journal](https://www.wsj.com/)
 * 2017/04/09 [Why Your Office Setup is Destroying Your Productivity](https://www.youtube.com/watch?v=d9p5Wyhp194) :tv::us: by [Michael McQueen](https://michaelmcqueen.net/)
 * 2017/02/14 [Quiet Doesn’t Cut It: Why Your Brain Might Work Better In Silence](https://www.fastcompany.com/3068168/quiet-doesnt-cut-it-why-your-brain-might-work-better-in-silence) :us::lock: by [Belle Beth Cooper](https://bellebcooper.com/) via [FastCompany](https://www.fastcompany.com/)
 * 2017/02/10 [Do The Woes Of Open-Plan Office Design Outweigh The Benefits?](https://www.forbes.com/sites/bisnow/2017/02/10/do-the-woes-of-open-plan-office-design-outweigh-the-benefits/) :us::lock: by Champaign Williams via [Forbes](https://www.forbes.com/)
