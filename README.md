@@ -1,4 +1,6 @@
-A manually curated list of studies and articles related to the advantages and drawbacks of open-plan offices.
+# Open-Plan Offices: Studies and Articles
+
+Open-plan offices are sold as a way to boost collaboration and cut costs. The research mostly says otherwise: after two companies moved their headquarters to open plans, face-to-face interaction fell by about 70% while email and instant messaging rose ([Bernstein & Turban, 2018](https://doi.org/10.1098/rstb.2017.0239)); simulated open-office noise raised workers' adrenaline levels and reduced their motivation, even though they did not feel more stressed ([Evans & Johnson, 2000](https://doi.org/10.1037/0021-9010.85.5.779)); and employees in open-plan offices of more than six people took 62% more sick days than those in private offices ([Pejtersen et al., 2011](https://doi.org/10.5271/sjweh.3167)).
 
 [![Dilbert](pix/dilbert-2013-08-03.gif)](https://web.archive.org/web/20230302140331/https://dilbert.com/strip/2013-08-03)
 
